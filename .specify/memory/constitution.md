@@ -1,55 +1,96 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: 0.0.0 → 1.0.0
+Modified principles: All 6 core principles are new.
+Added sections: Key Standards, Constraints, Success Criteria
+Removed sections: None
+Templates requiring updates:
+- .specify/templates/plan-template.md: ⚠ pending
+- .specify/templates/spec-template.md: ⚠ pending
+- .specify/templates/tasks-template.md: ⚠ pending
+- .specify/templates/commands/*.md: ⚠ pending
+- README.md: ⚠ pending
+- docs/quickstart.md: ⚠ pending
+Follow-up TODOs: None
+-->
+# AI-native Textbook on Physical AI & Humanoid Robotics built using Spec-Kit Plus, Claude Code, and Docusaurus for Hackathon Deployment. Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development First
+Every feature MUST follow a Spec → Plan → Task → Implementation workflow, ensuring a clear, structured approach to development.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. AI as Co-author and Execution Engine
+Claude Code and its Subagents MUST be leveraged as co-authors and the primary execution engine for development tasks, maximizing AI assistance.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Embodied Intelligence Focus
+The textbook MUST emphasize embodied intelligence, specifically AI in the physical world and humanoid robotics, as its core subject matter.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Learning by Building
+The educational approach MUST prioritize learning through practical implementation, progressing from simulation to edge deployment and real robots.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Reproducibility
+All commands and implementations MUST be reproducible on specified hardware (Ubuntu 22.04) or cloud GPU environments.
 
-### [PRINCIPLE_6_NAME]
+### VI. Accessibility
+The project MUST ensure accessibility through personalization of content and inclusion of Urdu translation.
 
+## Key Standards
 
-[PRINCIPLE__DESCRIPTION]
+### Every Chapter Structure
+Each chapter MUST include: a chapter specification (`spec`), an implementation plan (`sp.plan`), executable tasks, and a working implementation.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Command Reproducibility
+All commands MUST be reproducible on Ubuntu 22.04 or Cloud GPU environments, ensuring a consistent development and learning experience.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### Practical Demonstrations
+ROS 2, Gazebo, NVIDIA Isaac, and VLA MUST be practically demonstrated within the textbook content.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### RAG Chatbot Functionality
+The RAG chatbot MUST be capable of answering queries both from the entire book content and from user-selected text only.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Personalization
+Personalization features MUST adapt content based on the user's background and learning preferences.
+
+### Claude Subagents & Reusable Agent Skills
+Claude Subagents and reusable Agent Skills are REQUIRED to achieve bonus quality and demonstrate advanced agent capabilities.
+
+## Constraints
+
+### Platform
+The platform MUST be Docusaurus, deployed via GitHub Pages or Vercel.
+
+### Primary Tools
+Primary development tools MUST be Spec-Kit Plus and Claude Code.
+
+### Language
+The content language MUST be clear technical English, with an optional Urdu translation toggle.
+
+### Target Audience
+The target audience is intermediate to advanced AI & Robotics learners.
+
+### Module Mapping
+Each module MUST map directly to the official course structure.
+
+### Code Quality
+No broken commands or placeholder code is permitted in the final implementation.
+
+## Success Criteria
+
+### Fully Published AI-Native Textbook
+A fully published AI-native textbook with comprehensive Physical AI course content, an embedded RAG chatbot, Signup/Signin with personalization, and an Urdu translation toggle.
+
+### End-to-End Pipeline Visibility
+The entire Spec → Plan → Task → Implementation pipeline MUST be visible and demonstrable.
+
+### Capstone Project
+A Capstone project involving a Voice-to-Action Autonomous Humanoid (Simulated) MUST be included.
+
+### Public GitHub Repository & Live Deployment
+A public GitHub repository and a live deployed version of the book are required.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+All governance decisions are guided by the principles and standards outlined in this constitution. Amendments to this constitution require a documented proposal, approval from core stakeholders, and a plan for migrating existing artifacts if necessary. Compliance with these rules will be reviewed regularly.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-06 | **Last Amended**: 2025-12-06
