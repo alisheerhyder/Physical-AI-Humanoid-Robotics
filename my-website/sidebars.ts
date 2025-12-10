@@ -47,34 +47,11 @@ const sidebars: SidebarsConfig = {
         'module-4-vla/vla-integration',
       ],
     },
-    {
-      type: 'category',
-      label: 'Capstone',
-      items: ['capstone/autonomous-humanoid-project'],
-    },
-    {
-      type: 'category',
-      label: 'Hardware',
-      items: [
-        'hardware/workstation-requirements',
-        'hardware/edge-ai-kits',
-        'hardware/robot-lab-options',
-      ],
-    },
+    
     {
       type: 'category',
       label: 'Weekly Breakdown',
       items: ['weekly-breakdown/weeks-1-to-13'],
-    },
-    {
-      type: 'category',
-      label: 'Assessments',
-      items: [
-        'assessments/ros2-project',
-        'assessments/gazebo-simulation',
-        'assessments/isaac-perception-pipeline',
-        'assessments/capstone-evaluation',
-      ],
     },
   ],
 };
