@@ -15,16 +15,16 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://your-docusaurus-site.example.com',
+  url: 'https://alisheerhyder.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
 
+
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'facebook', // Usually your GitHub org/user name.
-  projectName: 'docusaurus', // Usually your repo name.
-
+  organizationName: 'alisheerhyder', // Usually your GitHub org/user name.
+  projectName: 'Physical-AI-Humanoid-Robotics-book', // Usually your repo name.
   onBrokenLinks: 'throw',
 
   // Even if you don't use internationalization, you can use this field to set
@@ -35,12 +35,14 @@ const config: Config = {
     locales: ['en'],
   },
 
+  
   presets: [
     [
       'classic',
       {
         docs: {
           sidebarPath: './sidebars.ts',
+           numberPrefixParser: false, // <- this keeps 01-, 02- prefixes
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
@@ -103,7 +105,7 @@ const config: Config = {
           items: [
             {
               label: 'Physical AI',
-              to: '/docs/introduction/01-what-is-physical-ai',
+              to: '/docs/introduction/what-is-physical-ai',
             },
           ],
         },
